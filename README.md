@@ -1,80 +1,55 @@
 # Hi, I'm Suhani Hunusnale 👋
 
-### B.Tech CSE Student | Data Science | Python Developer
+### B.Tech CSE (Data Science) Student | Python Developer | Exploring Backend & AI
 
-I'm a Computer Science undergraduate specializing in Data Science at Presidency University, Bengaluru.
+I'm a Computer Science student at Presidency University, Bengaluru, interested in building practical software solutions using Python, backend technologies, and AI.
 
-I'm interested in Python development, Artificial Intelligence, Machine Learning and building practical software solutions.
+I enjoy learning by building projects, solving problems, and exploring how technology can address real-world challenges.
 
-- 🎓 B.Tech CSE (Data Science), 2024–2028
-- 💻 Primary programming language: Python
-- 🌱 Currently exploring Backend Development and AI
-- 🤖 Interested in AI/ML and real-world applications
-- 📍 Bengaluru, India
+---
 
+### 🛠️ Technical Skills
 
-## 🛠️ Technical Skills
+- **Languages:** Python, Java, C, SQL
+- **Frameworks & Libraries:** Flask, Streamlit, Pandas, NumPy, Transformers
+- **Database:** MySQL, SQLite
+- **Tools:** Git, GitHub, VS Code
 
-**Programming Languages**
-- Python
-- Java
-- C
-- SQL
+---
 
-**Libraries & Frameworks**
-- Flask
-- Streamlit
-- Pandas
-- NumPy
-- Transformers
+### 🚀 Featured Projects
 
-**Database**
-- MySQL
+**1. HAL2 – Quantum Secure Communication Demo**  
+A Flask-based educational project demonstrating secure communication concepts using BB84 simulation and AES encryption.
 
-**Tools**
-- Git
-- GitHub
-- VS Code
+**2. SutraCraft – Interactive STEM Learning Platform**  
+A paper-to-digital learning platform that transforms STEM concepts into interactive simulations.
 
+**3. ContextIQ – Sales Meeting Contextualizer**  
+A tool that generates contextual pre-meeting briefs using prospect interaction history and AI.
 
-## 🚀 Featured Projects
+**4. AI Image Captioning Chatbot**  
+A Flask application that generates image captions using the BLIP model.
 
-### 1. Quantum Secure Communication System (HAL2)
-- BB84 quantum key distribution simulation.
-- AES-based message encryption.
-- Role-based authentication.
-- Threat monitoring and audit logging.
+---
 
-### 2. ContextIQ – Sales Meeting Contextualizer
-- AI-powered meeting context generation.
-- Interaction history management.
-- Hindsight memory integration.
-- Groq API integration.
+### 🎯 Currently Learning
 
-### 3. AI Image Captioning Chatbot
-- Image caption generation using BLIP.
-- Built with Python and Flask.
-- Hugging Face Transformers integration.
+- Python and Backend Development
+- Data Structures and Algorithms
+- Database Management
+- Artificial Intelligence and Machine Learning
 
-### 4. Resume Analyzer using NLP
-- Resume analysis against job descriptions.
-- Resume matching score.
-- Keyword extraction and analysis.
-- Built using Python and Streamlit.
+---
 
+### 📊 GitHub Activity
 
-## 📊 GitHub Statistics
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=suhanihunusnale-hub&show_icons=true&hide_border=true)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=suhanihunusnale-hub&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suhanihunusnale-hub&layout=compact&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suhanihunusnale-hub&layout=compact&theme=tokyonight&hide_border=true)
+---
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=suhanihunusnale-hub&theme=tokyonight&hide_border=true)
-
-
-## 🤝 Connect With Me
+### 📫 Connect With Me
 
 - GitHub: [@suhanihunusnale-hub](https://github.com/suhanihunusnale-hub)
-
-
-⭐ *Always learning, building and improving.*
