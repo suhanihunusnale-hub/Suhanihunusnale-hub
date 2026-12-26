@@ -53,3 +53,4 @@ A Flask application that generates image captions using the BLIP model.
 ### 📫 Connect With Me
 
 - GitHub: [@suhanihunusnale-hub](https://github.com/suhanihunusnale-hub)
+- LinkedIn: [Suhani Hunusnale](https://www.linkedin.com/in/suhani-hunusnale-3a552b34b/)
